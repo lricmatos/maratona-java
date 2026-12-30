@@ -2,7 +2,7 @@
 
 Repositório dos meus exercícios de Java, organizados por tema conforme avanço nos estudos.
 
-Sou o Ricardo, estou me preparando para conseguir um estágio como desenvolvedor. Antes daqui, concluí o curso de lógica de programação do Guanabara. Agora estou seguindo a Maratona Java (DevDojo) — atualmente por volta da aula 50 — codificando junto com as aulas e publicando os exercícios, mesmo os mais básicos. A ideia é simples: mostrar a evolução semana a semana, não esperar "ficar bom" para começar.
+Sou o Ricardo, estou me preparando para conseguir um estágio como desenvolvedor. Antes daqui, concluí o curso de lógica de programação do Guanabara. Agora estou seguindo a Maratona Java (DevDojo) — atualmente no bloco de orientação a objetos, criando classes como conta bancária — codificando junto com as aulas e publicando os exercícios, mesmo os mais básicos. A ideia é simples: mostrar a evolução semana a semana, não esperar "ficar bom" para começar.
 
 ## O que tem aqui
 
